@@ -1,0 +1,6 @@
+google-api-python-client 
+pandas 
+vaderSentiment 
+youtube-transcript-api 
+streamlit 
+plotly
